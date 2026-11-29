@@ -1,0 +1,30 @@
+# Виртуальное окружение
+venv/
+.venv/
+env/
+
+# Секреты и переменные окружения
+.env
+.env.*
+!.env.example
+
+# Кэш и системные файлы Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Базы данных и сырые данные (для Data Engineering)
+*.duckdb
+*.duckdb.wal
+*.db
+*.sqlite
+*.csv
+*.parquet
+data/
+
+# Настройки редакторов и ОС
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
